@@ -24,7 +24,7 @@ public class knight : MonoBehaviour
     public LayerMask groundLayer;
 
     public Image[] lives;
-    public int lifecount = 3;
+    public int lifecount = 6;
     private SpriteRenderer sprite;
 
     private Vector3 spawnLocation;
@@ -103,6 +103,7 @@ public class knight : MonoBehaviour
 
 
             lives[lifecount].enabled = false;
+            
         }
         if (collision.gameObject.CompareTag("coin"))
         {
