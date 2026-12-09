@@ -11,6 +11,8 @@ TagManager:
   - mutli shot
   - power up multi shot
   - Multi
+  - ememy
+  - coin
   layers:
   - Default
   - TransparentFX
@@ -18,7 +20,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - Ground
   - 
   - 
   - 
