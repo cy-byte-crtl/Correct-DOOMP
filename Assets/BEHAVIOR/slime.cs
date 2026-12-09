@@ -79,17 +79,9 @@ public class slime : MonoBehaviour
         animator.Play("slime death anim");
 
     }
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-
-
-        if (collision.gameObject.CompareTag("knight"))
-        {
-            Destroy(gameObject);
-
-        }
+   
     }
-}
+
 
 
 
